@@ -4,3 +4,7 @@
 -- vim.g.autoformat = true
 
 vim.opt.colorcolumn = "80"
+
+vim.g.lazyvim_python_lsp = "pyright" -- safer python default
+-- vim.g.lazyvim_python_lsp = "basedpyright" -- stricter python alternative
+vim.g.lazyvim_python_ruff = "ruff"
